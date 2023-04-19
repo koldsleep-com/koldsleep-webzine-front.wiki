@@ -1,4 +1,5 @@
 Welcome to the koldsleep-webzine-front wiki!
 
-https://user-images.githubusercontent.com/91522788/233080822-bbb504a8-308a-417f-9358-f93b2e00c71a.mov
+![화면-기록-2023-04-19-오후-9 54 21](https://user-images.githubusercontent.com/91522788/233081485-37a720b1-0e29-4b31-bd33-9b398f47ce47.gif)
+
 
